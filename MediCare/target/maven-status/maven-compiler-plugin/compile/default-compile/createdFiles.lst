@@ -1,0 +1,10 @@
+com\mycompany\medicare\DuplicatePatientException.class
+com\mycompany\medicare\Main.class
+com\mycompany\medicare\PatientCategory.class
+com\mycompany\medicare\Bed.class
+com\mycompany\medicare\HospitalService.class
+com\mycompany\medicare\Ward.class
+com\mycompany\medicare\PatientNotFoundException.class
+com\mycompany\medicare\BedNotAvailableException.class
+com\mycompany\medicare\Inpatient.class
+com\mycompany\medicare\Patient.class
